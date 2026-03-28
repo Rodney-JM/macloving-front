@@ -1,0 +1,10 @@
+{
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/memorias/page": "app/memorias/page.js",
+  "/galeria/page": "app/galeria/page.js",
+  "/datas/page": "app/datas/page.js",
+  "/timeline/page": "app/timeline/page.js",
+  "/viagens/page": "app/viagens/page.js",
+  "/cartas/page": "app/cartas/page.js"
+}

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream:       #FAF6F1;
+  --blush:       #F0D9CE;
+  --blush2:      #E8CFC3;
+  --rose:        #C97B6A;
+  --rose-light:  #F5E8E3;
+  --warm:        #8B5E52;
+  --deep:        #2C1F1A;
+  --muted:       #9E8880;
+  --border:      #EDE5DE;
+  --sidebar-w:   260px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--deep);
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--blush); border-radius: 4px; }
+
+@layer utilities {
+  .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .font-sans  { font-family: 'DM Sans', system-ui, sans-serif; }
+
+  .gradient-blush {
+    background: linear-gradient(135deg, var(--blush) 0%, var(--blush2) 100%);
+  }
+  .gradient-deep {
+    background: linear-gradient(135deg, #2C1F1A 0%, #4A2C24 100%);
+  }
+  .gradient-photo-1 { background: linear-gradient(150deg, #EFCFC4 0%, #D9A898 100%); }
+  .gradient-photo-2 { background: linear-gradient(150deg, #E8D5C4 0%, #CBA98C 100%); }
+  .gradient-photo-3 { background: linear-gradient(150deg, #F0D9CE 0%, #C08070 100%); }
+  .gradient-photo-4 { background: linear-gradient(150deg, #DBC4BA 0%, #B8917F 100%); }
+  .gradient-photo-5 { background: linear-gradient(150deg, #F5E6DC 0%, #D4A090 100%); }
+  .gradient-photo-6 { background: linear-gradient(150deg, #C9B5A8 0%, #9E7A6A 100%); }
+  .gradient-photo-7 { background: linear-gradient(150deg, #E2C8BE 0%, #B89080 100%); }
+  .gradient-photo-8 { background: linear-gradient(150deg, #F0E0D6 0%, #C8A090 100%); }
+}
